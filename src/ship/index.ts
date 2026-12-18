@@ -1,0 +1,1 @@
+export { VoyageShip } from './VoyageShip';

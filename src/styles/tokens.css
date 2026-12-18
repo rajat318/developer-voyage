@@ -1,0 +1,52 @@
+:root {
+  /* Core Maritime Palette */
+  --color-navy-deep: #071322;
+  --color-navy-primary: #0b1d33;
+  --color-navy-elevated: #122a46;
+  --color-navy-glass: rgba(11, 29, 51, 0.78);
+
+  --color-teal-deep: #0d4349;
+  --color-teal-primary: #16646b;
+  --color-teal-bright: #24828a;
+
+  --color-gold-antique: #c69a4b;
+  --color-gold-bright: #e0ba73;
+  --color-gold-muted: #8d6b2f;
+  --color-gold-border: rgba(198, 154, 75, 0.34);
+
+  --color-ivory-warm: #f5ede0;
+  --color-ivory-cream: #faf5ec;
+  --color-ivory-muted: #c9bfa9;
+
+  /* Semantic Surfaces & Text */
+  --surface-canvas: var(--color-navy-deep);
+  --surface-panel: rgba(11, 29, 51, 0.82);
+  --surface-panel-strong: rgba(7, 19, 34, 0.94);
+  --text-primary: var(--color-ivory-cream);
+  --text-secondary: var(--color-ivory-muted);
+  --text-accent: var(--color-gold-bright);
+
+  /* Typography */
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
+
+  /* Spacing & Radii */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Z-index layers */
+  --z-canvas: 1;
+  --z-hud: 10;
+  --z-loading: 20;
+  --z-fallback: 30;
+}
